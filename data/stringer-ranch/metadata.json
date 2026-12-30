@@ -1,0 +1,304 @@
+{
+ "property": {
+  "name": "Stringer Ranch",
+  "acres": 1104,
+  "price": "$12,995,100",
+  "county": "Palo Pinto County, Texas",
+  "brokerage": "Capitol Ranch Real Estate",
+  "agent": "Steve Ruffner, DVM",
+  "listingUrl": "https://ranchrealestate.com/property/stringer-ranch-1-104-acres-a-true-legacy-ranch-on-possum-kingdom-lake-palo-pinto-texas/106809/",
+  "elevationRangeFt": [
+   1006,
+   1359
+  ],
+  "seasonalCreekMiles": 1.5,
+  "drawMiles": 3.5,
+  "deededAcres": 1104.47,
+  "gisAcres": 1089,
+  "parcelsCount": 7,
+  "lakeFt": 996,
+  "lakeMiles": 0.04
+ },
+ "origin": {
+  "lon": -98.5199,
+  "lat": 32.9092,
+  "mPerDegLon": 93548.9026597171,
+  "mPerDegLat": 110903.63406155963,
+  "baseElevationM": 306.68
+ },
+ "inner": {
+  "minE": -4032.0,
+  "maxE": 4032.0,
+  "minN": -4032.0,
+  "maxN": 4032.0,
+  "nx": 1345,
+  "nz": 1345,
+  "step": 6.0,
+  "minElevM": 303.7039489746094,
+  "maxElevM": 423.9770812988281
+ },
+ "outer": {
+  "minE": -35064.0,
+  "maxE": 35064.0,
+  "minN": -35064.0,
+  "maxN": 35064.0,
+  "nx": 1949,
+  "nz": 1949,
+  "step": 36.0,
+  "minElevM": 227.17454528808594,
+  "maxElevM": 486.4843444824219,
+  "holeCol0": 862,
+  "holeCol1": 1086,
+  "holeRow0": 862,
+  "holeRow1": 1086
+ },
+ "insets": [
+  {
+   "e": 0.0,
+   "n": 0.0,
+   "half": 1600.0
+  }
+ ],
+ "chm": {
+  "nx": 806,
+  "nz": 806,
+  "maxHeightM": 33.15
+ },
+ "trees": {
+  "heightScale": 1.3,
+  "coreScale": 0.32,
+  "panoramaScale": 1.0
+ },
+ "stats": {
+  "treeCount": 431492,
+  "hydroSegments": 123,
+  "roadsCount": 918,
+  "buildingsCount": 1145
+ },
+ "qualityAudit": {
+  "totalPlants": 431492,
+  "totalTrees": 410573,
+  "onRanchTrees": 106633,
+  "onRanchShrubs": 12233,
+  "crownsDetected": 2759936,
+  "lowBrush": 17227,
+  "asheJuniper": 203294,
+  "honeyMesquite": 13909,
+  "liveOak": 61734,
+  "postOak": 115186,
+  "streamsideBrush": 713,
+  "pecanElm": 4908,
+  "standingDead": 10829,
+  "mixedShrub": 3692,
+  "crownsTouchingCreeks": 0,
+  "crownsTouchingDraws": 0,
+  "crownsTouchingPondsAndLake": 0,
+  "crownsTouchingRoofs": 0,
+  "crownsTouchingRoads": 0,
+  "waterPolygonsChecked": 425,
+  "streamSegmentsChecked": 123,
+  "roofsChecked": 3626,
+  "roadSegmentsChecked": 919
+ },
+ "anchors": {
+  "highPoint": [
+   572.0,
+   -16.0
+  ],
+  "gate": [
+   492.3,
+   -1355.5
+  ],
+  "ponds": [
+   [
+    396.9,
+    -159.4
+   ],
+   [
+    -41.1,
+    530.9
+   ],
+   [
+    -1181.9,
+    1019.0
+   ],
+   [
+    1031.2,
+    -1121.5
+   ]
+  ],
+  "creek": [
+   [
+    -935.3,
+    252.8
+   ],
+   [
+    -843.6,
+    871.2
+   ],
+   [
+    -875.8,
+    1296.0
+   ]
+  ],
+  "ranchRoad": [
+   [
+    542.4,
+    -900.2
+   ],
+   [
+    324.6,
+    59.1
+   ],
+   [
+    -301.1,
+    562.1
+   ],
+   [
+    -950.6,
+    830.8
+   ]
+  ],
+  "fm1148": [
+   [
+    895.2,
+    -1473.2
+   ],
+   [
+    -0.3,
+    -1337.4
+   ],
+   [
+    -844.0,
+    -576.5
+   ]
+  ],
+  "lake": [
+   [
+    800.0,
+    -1800.0
+   ],
+   [
+    -800.0,
+    -1200.0
+   ],
+   [
+    2300.0,
+    -600.0
+   ],
+   [
+    2400.0,
+    -2400.0
+   ],
+   [
+    -600.0,
+    -2900.0
+   ],
+   [
+    1500.0,
+    -3900.0
+   ]
+  ],
+  "peaks": [
+   [
+    "Caudill Mountain",
+    1506.0,
+    -286.0,
+    1391
+   ],
+   [
+    "Johnson Peak",
+    3852.0,
+    -3132.0,
+    1346
+   ],
+   [
+    "Bald Mountain",
+    4824.0,
+    -108.0,
+    1129
+   ],
+   [
+    "Harris Peak",
+    4284.0,
+    3168.0,
+    1358
+   ],
+   [
+    "McAdams Peak",
+    9072.0,
+    -1656.0,
+    1388
+   ],
+   [
+    "Hughes Mountain",
+    -6336.0,
+    -5976.0,
+    1288
+   ],
+   [
+    "Hayrick Mountain",
+    288.0,
+    -8244.0,
+    1375
+   ],
+   [
+    "Shin Oak Mountain",
+    3780.0,
+    12312.0,
+    1249
+   ],
+   [
+    "Crow Peak",
+    7704.0,
+    8964.0,
+    1275
+   ]
+  ]
+ },
+ "horizon": [
+  {
+   "kind": "jet",
+   "title": "Graham Municipal (KRPH)",
+   "sub": "Nearest jet-fuel FBO",
+   "at": [
+    -3264.9,
+    22347.1
+   ],
+   "drive": "23 mi \u00b7 about 45 min"
+  },
+  {
+   "kind": "town",
+   "title": "Graham, Texas",
+   "sub": "Nearest town",
+   "at": [
+    -6511.0,
+    21936.7
+   ],
+   "drive": "21 mi \u00b7 about 40 min"
+  },
+  {
+   "kind": "jet",
+   "title": "DFW International",
+   "sub": "Major commercial airport",
+   "at": [
+    138415.0,
+    -1042.5
+   ],
+   "drive": "130 mi \u00b7 about 2 h 45"
+  }
+ ],
+ "sources": [
+  "Palo Pinto County parcels in the 2023 Texas statewide parcel layer (TxGIO StratMap), accounts R1006, R1168, R7513, R9067, R9632, R9663 and R9815 as printed in the listing",
+  "USGS 3DEP 1 m elevation model and 2017 lidar point cloud",
+  "USDA NAIP, 25 August 2024, 4-band, 0.6 m",
+  "Meta / WRI canopy height model v2",
+  "Copernicus Sentinel-2, January and August 2026",
+  "USGS NHD, re-traced on lidar and photo",
+  "USGS PAD-US 4",
+  "FEMA / ORNL USA Structures",
+  "USGS GNIS",
+  "LANDFIRE 2023",
+  "OpenStreetMap"
+ ]
+}
